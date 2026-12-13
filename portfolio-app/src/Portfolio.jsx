@@ -69,6 +69,32 @@ const projects = [
     desc: "Marketing site with a component-driven layout built for fast iteration and clean handoff from Figma.",
     stack: ["HTML5", "CSS3", "Tailwind", "JavaScript"],
   },
+
+  {
+    name: "Event Multiveersal",
+    tag: "Live",
+    url: "https://eventmultiveersal.com/",
+    desc: "Event management site with artist booking, galleries and enquiry form, built with a custom WordPress theme.",
+    stack: [
+      "WordPress",
+      "Tailwind CSS",
+      "JavaScript",
+      "ACF",
+      "CPT",
+      "REST API",
+      "Plugins",
+    ],
+  },
+
+  {
+    name: "Animal Feed",
+    type: "Client",
+    tag: "Live",
+    link: "https://ggaf.co.in/animal_feed/",
+    desc: "Product catalogue for a feed supplier with category browsing and an enquiry flow.",
+    stack: ["React", "HTML5", "CSS3", "Tailwind", "JavaScript", "PhotoShop"],
+  },
+  
   {
     name: "Nikkan Dance Academy",
     type: "Client",
@@ -77,14 +103,14 @@ const projects = [
     desc: "Mobile-first academy site with responsive media galleries and accessible navigation.",
     stack: ["HTML5", "CSS3", "Tailwind", "JavaScript"],
   },
-  {
-    name: "Skills and Brilliance Towards Growth",
-    type: "Client",
-    tag: "Live",
-    link: "https://stageforwork.com/sbmindtree/",
-    desc: "Informational site focused on readable typography and a calm, structured page hierarchy.",
-    stack: ["HTML5", "CSS3", "Tailwind", "JavaScript"],
-  },
+  // {
+  //   name: "Skills and Brilliance Towards Growth",
+  //   type: "Client",
+  //   tag: "Live",
+  //   link: "https://stageforwork.com/sbmindtree/",
+  //   desc: "Informational site focused on readable typography and a calm, structured page hierarchy.",
+  //   stack: ["HTML5", "CSS3", "Tailwind", "JavaScript"],
+  // },
   {
     name: "MyJob Portal",
     type: "Personal",
@@ -101,6 +127,7 @@ const projects = [
       "JSON",
     ],
   },
+
   {
     name: "Apeiro BIM",
     type: "Client",
@@ -110,14 +137,7 @@ const projects = [
     desc: "Professional BIM services website built with WordPress, featuring service showcases, project galleries and responsive business-focused design.",
     stack: ["WordPress", "Elementor", "CSS"],
   },
-  {
-    name: "Animal Feed",
-    type: "Client",
-    tag: "In progress",
-    link: "https://legendary-bienenstitch-b41820.netlify.app/",
-    desc: "Product catalogue for a feed supplier with category browsing and an enquiry flow.",
-    stack: ["React", "HTML5", "CSS3", "Tailwind", "JavaScript", "PhotoShop"],
-  },
+
   {
     name: "Market Veda",
     type: "Client",
@@ -141,6 +161,21 @@ const projects = [
     link: "https://spiffy-syrniki-b10ca2.netlify.app/",
     desc: "Agency portfolio site with case-study cards and a bold, type-led hero section.",
     stack: ["HTML5", "CSS3", "Tailwind", "JavaScript"],
+  },
+  {
+    name: "Yoga Sadhana",
+    tag: "In progress",
+    url: "https://stageforwork.com/wp_zone/yogasadhana/",
+    desc: "Yoga website with class and service pages, managed through custom post types and ACF fields, with a custom Tailwind-styled WordPress theme.",
+    stack: [
+      "WordPress",
+      "Tailwind CSS",
+      "JavaScript",
+      "ACF",
+      "CPT",
+      "REST API",
+      "Plugins",
+    ],
   },
 ];
 
