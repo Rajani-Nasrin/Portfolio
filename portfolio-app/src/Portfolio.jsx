@@ -886,7 +886,7 @@ const Sidebar = ({
         </button>
 
         <a
-          href="/Rajani-Nasrin-NewResume.pdf"
+          href="/Rajani Nasrin-Resume.pdf"
           target="_blank"
           rel="noopener noreferrer"
           className="flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-violet-500 to-rose-400 py-2.5 text-sm font-semibold text-white shadow-md shadow-violet-500/20 transition-transform hover:scale-[1.02]"
@@ -1143,7 +1143,7 @@ if (
       </div>
 
       <a
-        href="/Rajani-Nasrin-NewResume.pdf"
+        href="/Rajani Nasrin-Resume.pdf"
         target="_blank"
         rel="noopener noreferrer"
         className="group fixed right-[-120px] top-1/2 z-50 flex -translate-y-1/2 items-center gap-3 rounded-l-2xl bg-gradient-to-r from-violet-500 to-rose-400 px-3 md:px-4 py-3 text-white shadow-xl transition-all duration-300 hover:right-0"
