@@ -47,7 +47,15 @@ const skillGroups = [
   },
   {
     title: "Tooling",
-    items: ["Git", "GitHub", "WordPress"],
+    items: [
+      "Git",
+      "GitHub",
+      "WordPress",
+      "Plugins",
+      "ACF",
+      "Custom Post Types",
+      "REST API",
+    ],
   },
   {
     title: "Professional",
@@ -94,7 +102,7 @@ const projects = [
     desc: "Product catalogue for a feed supplier with category browsing and an enquiry flow.",
     stack: ["React", "HTML5", "CSS3", "Tailwind", "JavaScript", "PhotoShop"],
   },
-  
+
   {
     name: "Nikkan Dance Academy",
     type: "Client",
